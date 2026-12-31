@@ -1,4 +1,4 @@
-# MD. Rakib Mia — Developer Portfolio (V6)
+# MD. Rakib Mia — Developer Portfolio 
 Work-first premium responsive portfolio, built with HTML, CSS and vanilla JavaScript for GitHub Pages. No build step, external libraries, backend or database is required.
 
 ## Local review
